@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "AI is probably the most important thing humanity has ever worked on."
+> "Make it work, make it right, make it fast."
 >
-> — **Sundar Pichai**
+> — **Kent Beck**
