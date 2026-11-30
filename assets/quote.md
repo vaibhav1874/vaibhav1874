@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Make it work, make it right, make it fast."
+> "Consistency beats talent when talent isn't consistent."
 >
-> — **Kent Beck**
+> — **Unknown**
