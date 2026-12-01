@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Consistency beats talent when talent isn't consistent."
+> "The science of today is the technology of tomorrow."
 >
-> — **Unknown**
+> — **Edward Teller**
