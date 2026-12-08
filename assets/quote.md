@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Data is the new oil. AI is the new electricity."
+> "The science of today is the technology of tomorrow."
 >
-> — **Andrew Ng**
+> — **Edward Teller**
