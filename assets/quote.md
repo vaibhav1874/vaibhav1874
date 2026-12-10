@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "AI is probably the most important thing humanity has ever worked on."
+> "Success is the sum of small efforts, repeated day in and day out."
 >
-> — **Sundar Pichai**
+> — **Robert Collier**
