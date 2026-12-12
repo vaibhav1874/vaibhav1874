@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Every great developer you know got there by solving problems they were unqualified to solve until they did it."
+> "The future belongs to those who learn, build, and ship."
 >
-> — **Patrick McKenzie**
+> — **Unknown**
