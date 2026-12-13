@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "The future belongs to those who learn, build, and ship."
+> "Programs must be written for people to read, and only incidentally for machines to execute."
 >
-> — **Unknown**
+> — **Harold Abelson**
