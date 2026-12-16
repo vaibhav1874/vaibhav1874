@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "A person who never made a mistake never tried anything new."
+> "It always seems impossible until it's done."
 >
-> — **Albert Einstein**
+> — **Nelson Mandela**
