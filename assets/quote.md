@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "The goal of AI is not to replace human intelligence, but to augment it."
+> "Any sufficiently advanced technology is indistinguishable from magic."
 >
-> — **Fei-Fei Li**
+> — **Arthur C. Clarke**
