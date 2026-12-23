@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Any sufficiently advanced technology is indistinguishable from magic."
+> "The secret of getting ahead is getting started."
 >
-> — **Arthur C. Clarke**
+> — **Mark Twain**
