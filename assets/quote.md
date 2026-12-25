@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Don't watch the clock; do what it does. Keep going."
+> "Engineering is not only study of 45 subjects but it is moral studies of intellectual life."
 >
-> — **Sam Levenson**
+> — **Prakhar Srivastav**
