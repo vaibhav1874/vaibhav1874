@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Consistency beats talent when talent isn't consistent."
+> "Code is like humor. When you have to explain it, it's bad."
 >
-> — **Unknown**
+> — **Cory House**
