@@ -1,4 +1,4 @@
 <!-- AUTO-UPDATED DAILY BY GITHUB ACTIONS — DO NOT EDIT -->
-> "Code is like humor. When you have to explain it, it's bad."
+> "Machines take me by surprise with great frequency."
 >
-> — **Cory House**
+> — **Alan Turing**
